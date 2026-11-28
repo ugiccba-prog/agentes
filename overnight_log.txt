@@ -10536,3 +10536,10 @@
 [2026-11-28 17:45:31]    GBP/USD | Esperando señal de chimichurri_alpha
 [2026-11-28 17:45:32] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
 [2026-11-28 17:45:52] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,896.68 (3A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,337.65 (2A/28C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,970.00 (1A/38C) | 7. Escape: $11,479.61 (1A/44C)
+[2026-11-28 18:01:04] ☁️ [GITHUB CLOUD] Cierre de vela #39 (7 Opciones) de la sesión #41...
+[2026-11-28 18:01:07]    SUI/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 18:01:10]    AVAX/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 18:01:11]    GBP/JPY | Esperando señal de bollinger_reversion
+[2026-11-28 18:01:11]    GBP/USD | Esperando señal de chimichurri_alpha
+[2026-11-28 18:01:11] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
+[2026-11-28 18:01:30] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,905.77 (3A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,308.09 (2A/28C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,968.25 (1A/38C) | 7. Escape: $11,479.61 (1A/44C)
