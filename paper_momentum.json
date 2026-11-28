@@ -1,9 +1,9 @@
 {
   "initial_balance_usd": 10000.0,
   "cash_balance_usd": 8981.77,
-  "equity_usd": 8927.06,
+  "equity_usd": 8925.91,
   "realized_pnl_usd": -1018.23,
-  "unrealized_pnl_usd": -54.71,
+  "unrealized_pnl_usd": -55.86,
   "peak_equity_usd": 10730.43,
   "realized_peak_equity_usd": 10633.98,
   "day_start_equity_usd": 8801.25,
@@ -15,7 +15,7 @@
   "total_trades": 42,
   "winning_trades": 18,
   "losing_trades": 24,
-  "last_updated": "2026-11-28 16:06:32 UTC",
+  "last_updated": "2026-11-28 16:09:39 UTC",
   "open_positions": [
     {
       "id": "ORD-519337",
@@ -63,14 +63,14 @@
       "side": "LONG",
       "entry_time": "2026-11-28 16:01:06 UTC",
       "entry_price": 59492.08,
-      "current_price": 59520.35,
+      "current_price": 59513.92,
       "size": 0.17928,
       "notional_usd": 10665.75,
       "stop_loss": 59242.9541852041,
       "take_profit": 60131.1345369898,
       "initial_risk_dist": 249.1258147959,
-      "unrealized_pnl_usd": -5.6,
-      "unrealized_pnl_pct": -0.05,
+      "unrealized_pnl_usd": -6.75,
+      "unrealized_pnl_pct": -0.06,
       "reason": "Régimen Híbrido [Tendencia ADX=39.0] | Chimichurri Alpha LONG (ADX=39.0, Vol=1.89x, RSI=58.4, Ruptura Donchian)",
       "broker_mode": "Paper Trading En Vivo (Datos Reales)"
     }
