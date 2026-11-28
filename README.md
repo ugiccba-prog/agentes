@@ -2,7 +2,7 @@
 
 > 📱 **LINK PÚBLICO PARA EL CELULAR (Funciona con tu PC apagada):**  
 > 👉 **https://ugiccba-prog.github.io/agentes/**  
-> 🟢 **Modo Activo:** `🦈 Violenta & Sagaz (Recomendado)` | **Sesión #:** `40` | **Última actualización:** `2026-11-28 17:17:56 UTC`
+> 🟢 **Modo Activo:** `🦈 Violenta & Sagaz (Recomendado)` | **Sesión #:** `41` | **Última actualización:** `2026-11-28 17:18:56 UTC`
 
 ---
 
@@ -85,24 +85,24 @@
 ## 📜 Últimos Eventos de la Bitácora (`overnight_log.txt`)
 
 ```text
-[2026-11-28 16:45:35] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
-[2026-11-28 16:45:52] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,925.11 (3A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,284.54 (1A/28C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,940.39 (0A/38C) | 7. Escape: $11,479.61 (1A/44C)
-[2026-11-28 17:00:27] ☁️ [GITHUB CLOUD] Cierre de vela #206 (7 Opciones) de la sesión #40...
-[2026-11-28 17:00:30]    SUI/USDT | Esperando señal de chimichurri_alpha
-[2026-11-28 17:00:33]    AVAX/USDT | Esperando señal de chimichurri_alpha
-[2026-11-28 17:00:34]    GBP/JPY | Esperando señal de bollinger_reversion
-[2026-11-28 17:00:34]    GBP/USD | Esperando señal de chimichurri_alpha
-[2026-11-28 17:00:34] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
-[2026-11-28 17:00:37] [2. Híbrido ADX] 🛡️ [RiskManager] BTC/USDT LONG bloqueado: ya hay posición abierta en este símbolo
-[2026-11-28 17:00:51] [3. Chimichurri] 🛡️ [RiskManager] BTC/USDT LONG bloqueado: poco margen de apalancamiento restante
-[2026-11-28 17:00:51] [4. Francotirador] 🎯 [Francotirador] BTC/USDT LONG descartado: sin alineación Macro 1H (0)
-[2026-11-28 17:00:51] [5. Berserker] 🛡️ [RiskManager] BTC/USDT LONG bloqueado: FRENO EMERGENCIA: drawdown 21.4% desde pico realizado
-[2026-11-28 17:00:51] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,945.09 (3A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,284.54 (1A/28C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,940.39 (0A/38C) | 7. Escape: $11,479.61 (1A/44C)
-[2026-11-28 17:15:26] ☁️ [GITHUB CLOUD] Cierre de vela #220 (7 Opciones) de la sesión #40...
-[2026-11-28 17:15:30]    SUI/USDT | Esperando señal de chimichurri_alpha
-[2026-11-28 17:15:33]    AVAX/USDT | Esperando señal de chimichurri_alpha
-[2026-11-28 17:15:33]    GBP/JPY | Esperando señal de bollinger_reversion
-[2026-11-28 17:15:33]    GBP/USD | Esperando señal de chimichurri_alpha
-[2026-11-28 17:15:33] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
-[2026-11-28 17:15:51] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,948.04 (3A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,284.54 (1A/28C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,940.39 (0A/38C) | 7. Escape: $11,479.61 (1A/44C)
+[2026-11-28 17:18:16] 🛠️ INICIANDO FASE DE VALIDACIÓN WALK-FORWARD (50% Train / 25% Val / 25% Test)...
+[2026-11-28 17:18:19]    🔎 [BTC/USDT] -> ACTIVO (Canasta sin WF) | chimichurri_alpha
+[2026-11-28 17:18:23]    🔎 [ETH/USDT] -> PAUSADO | Walk-Forward OOS rechazado
+[2026-11-28 17:18:27]    🔎 [SOL/USDT] -> ACTIVO (Canasta sin WF) | chimichurri_alpha
+[2026-11-28 17:18:30]    🔎 [BNB/USDT] -> ACTIVO (Canasta sin WF) | chimichurri_alpha
+[2026-11-28 17:18:34]    🔎 [XRP/USDT] -> PAUSADO | Walk-Forward OOS rechazado
+[2026-11-28 17:18:38]    🔎 [DOGE/USDT] -> ACTIVO (Canasta sin WF) | chimichurri_alpha
+[2026-11-28 17:18:41]    🔎 [SUI/USDT] -> ACTIVO | WF OOS APROBADO (chimichurri_alpha) | PF=1.82, Exp=+0.45R, WR=51.7%, Trades=29
+[2026-11-28 17:18:45]    🔎 [AVAX/USDT] -> ACTIVO | WF OOS APROBADO (chimichurri_alpha) | PF=1.48, Exp=+0.27R, WR=50.0%, Trades=24
+[2026-11-28 17:18:48]    🔎 [LINK/USDT] -> PAUSADO | Walk-Forward OOS rechazado
+[2026-11-28 17:18:52]    🔎 [PEPE/USDT] -> ACTIVO (Canasta sin WF) | volatility_breakout
+[2026-11-28 17:18:55]    🔎 [ADA/USDT] -> PAUSADO | Walk-Forward OOS rechazado
+[2026-11-28 17:18:55]    🔎 [XAU/USD] -> PAUSADO | Walk-Forward OOS rechazado
+[2026-11-28 17:18:55]    🔎 [GBP/JPY] -> ACTIVO | WF OOS APROBADO (bollinger_reversion) | PF=2.67, Exp=+0.66R, WR=66.7%, Trades=9
+[2026-11-28 17:18:56]    🔎 [EUR/JPY] -> PAUSADO | Walk-Forward OOS rechazado
+[2026-11-28 17:18:56]    🔎 [EUR/USD] -> PAUSADO | Walk-Forward OOS rechazado
+[2026-11-28 17:18:56]    🔎 [GBP/USD] -> ACTIVO | WF OOS APROBADO (chimichurri_alpha) | PF=1.46, Exp=+0.25R, WR=52.0%, Trades=25
+[2026-11-28 17:18:56]    🔎 [USD/JPY] -> PAUSADO | Walk-Forward OOS rechazado
+[2026-11-28 17:18:56]    🔎 [AUD/USD] -> PAUSADO | Walk-Forward OOS rechazado
+[2026-11-28 17:18:56] ✅ FASE WALK-FORWARD COMPLETADA (0 ajustes aplicados).
 ```
