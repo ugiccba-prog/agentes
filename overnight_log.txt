@@ -10350,3 +10350,5 @@
 [2026-11-28 14:19:48]    🔎 [USD/JPY] -> PAUSADO | Walk-Forward OOS rechazado
 [2026-11-28 14:19:48]    🔎 [AUD/USD] -> PAUSADO | Walk-Forward OOS rechazado
 [2026-11-28 14:19:48] ✅ FASE WALK-FORWARD COMPLETADA (0 ajustes aplicados).
+[2026-11-28 14:26:11] [2. Híbrido ADX] ✅ CERRADA DOGE/USDT (SHORT) a 0.05666 | PnL: $+0.46 USD (Stop Loss / Trailing Stop Ejecutado)
+[2026-11-28 14:26:12] [7. Escape] ✅ CERRADA DOGE/USDT (SHORT) a 0.05666 | PnL: $+92.26 USD (Stop Loss / Trailing Stop Ejecutado)
