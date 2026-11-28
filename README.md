@@ -2,7 +2,7 @@
 
 > 📱 **LINK PÚBLICO PARA EL CELULAR (Funciona con tu PC apagada):**  
 > 👉 **https://ugiccba-prog.github.io/agentes/**  
-> 🟢 **Modo Activo:** `🦈 Violenta & Sagaz (Recomendado)` | **Sesión #:** `40` | **Última actualización:** `2026-11-28 15:28:37 UTC`
+> 🟢 **Modo Activo:** `🦈 Violenta & Sagaz (Recomendado)` | **Sesión #:** `40` | **Última actualización:** `2026-11-28 15:32:02 UTC`
 
 ---
 
@@ -85,13 +85,6 @@
 ## 📜 Últimos Eventos de la Bitácora (`overnight_log.txt`)
 
 ```text
-[2026-11-28 15:19:48] 🛠️ INICIANDO FASE DE VALIDACIÓN WALK-FORWARD (50% Train / 25% Val / 25% Test)...
-[2026-11-28 15:19:52]    🔎 [BTC/USDT] -> ACTIVO (Canasta sin WF) | chimichurri_alpha
-[2026-11-28 15:19:56]    🔎 [ETH/USDT] -> PAUSADO | Walk-Forward OOS rechazado
-[2026-11-28 15:19:59]    🔎 [SOL/USDT] -> ACTIVO (Canasta sin WF) | chimichurri_alpha
-[2026-11-28 15:20:03]    🔎 [BNB/USDT] -> ACTIVO (Canasta sin WF) | chimichurri_alpha
-[2026-11-28 15:20:07]    🔎 [XRP/USDT] -> PAUSADO | Walk-Forward OOS rechazado
-[2026-11-28 15:20:11]    🔎 [DOGE/USDT] -> ACTIVO (Canasta sin WF) | chimichurri_alpha
 [2026-11-28 15:20:14]    🔎 [SUI/USDT] -> ACTIVO | WF OOS APROBADO (chimichurri_alpha) | PF=1.82, Exp=+0.45R, WR=51.7%, Trades=29
 [2026-11-28 15:20:18]    🔎 [AVAX/USDT] -> ACTIVO | WF OOS APROBADO (chimichurri_alpha) | PF=1.48, Exp=+0.27R, WR=50.0%, Trades=24
 [2026-11-28 15:20:22]    🔎 [LINK/USDT] -> PAUSADO | Walk-Forward OOS rechazado
@@ -105,4 +98,11 @@
 [2026-11-28 15:20:30]    🔎 [USD/JPY] -> PAUSADO | Walk-Forward OOS rechazado
 [2026-11-28 15:20:30]    🔎 [AUD/USD] -> PAUSADO | Walk-Forward OOS rechazado
 [2026-11-28 15:20:30] ✅ FASE WALK-FORWARD COMPLETADA (0 ajustes aplicados).
+[2026-11-28 15:30:39] ☁️ [GITHUB CLOUD] Cierre de vela #122 (7 Opciones) de la sesión #40...
+[2026-11-28 15:30:42]    SUI/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 15:30:45]    AVAX/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 15:30:45]    GBP/JPY | Esperando señal de bollinger_reversion
+[2026-11-28 15:30:46]    GBP/USD | Esperando señal de chimichurri_alpha
+[2026-11-28 15:30:46] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
+[2026-11-28 15:31:02] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,932.66 (2A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,284.54 (1A/28C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,940.39 (0A/38C) | 7. Escape: $11,479.61 (1A/44C)
 ```
