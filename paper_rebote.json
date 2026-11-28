@@ -1,9 +1,9 @@
 {
   "initial_balance_usd": 10000.0,
   "cash_balance_usd": 8940.39,
-  "equity_usd": 8962.72,
+  "equity_usd": 8958.65,
   "realized_pnl_usd": -1059.61,
-  "unrealized_pnl_usd": 22.33,
+  "unrealized_pnl_usd": 18.26,
   "peak_equity_usd": 10218.73,
   "realized_peak_equity_usd": 10136.59,
   "day_start_equity_usd": 8831.95,
@@ -15,7 +15,7 @@
   "total_trades": 38,
   "winning_trades": 16,
   "losing_trades": 22,
-  "last_updated": "2026-11-28 18:28:42 UTC",
+  "last_updated": "2026-11-28 18:32:22 UTC",
   "open_positions": [
     {
       "id": "ORD-73673",
@@ -25,14 +25,14 @@
       "side": "SHORT",
       "entry_time": "2026-11-28 17:31:13 UTC",
       "entry_price": 553.13,
-      "current_price": 551.81,
+      "current_price": 551.95,
       "size": 29.09389,
       "notional_usd": 16092.7,
       "stop_loss": 555.3703036198,
       "take_profit": 547.4242409504,
       "initial_risk_dist": 2.2403036198,
-      "unrealized_pnl_usd": 22.33,
-      "unrealized_pnl_pct": 0.14,
+      "unrealized_pnl_usd": 18.26,
+      "unrealized_pnl_pct": 0.11,
       "reason": "Rechazo en Banda Superior Bollinger (%B=1.07, ADX=19.8) + Giro RSI (58.8)",
       "broker_mode": "Paper Trading En Vivo (Datos Reales)"
     }

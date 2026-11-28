@@ -10570,3 +10570,14 @@
 [2026-11-28 18:19:58]    🔎 [USD/JPY] -> PAUSADO | Walk-Forward OOS rechazado
 [2026-11-28 18:19:58]    🔎 [AUD/USD] -> PAUSADO | Walk-Forward OOS rechazado
 [2026-11-28 18:19:58] ✅ FASE WALK-FORWARD COMPLETADA (0 ajustes aplicados).
+[2026-11-28 18:30:49] ☁️ [GITHUB CLOUD] Cierre de vela #65 (7 Opciones) de la sesión #41...
+[2026-11-28 18:30:52]    SUI/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 18:30:55]    AVAX/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 18:30:55]    GBP/JPY | Esperando señal de bollinger_reversion
+[2026-11-28 18:30:56]    GBP/USD | Esperando señal de chimichurri_alpha
+[2026-11-28 18:30:56] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
+[2026-11-28 18:31:12] [2. Híbrido ADX] PEPE/USDT | 🚀 ORDEN ABIERTA [Paper Trading En Vivo (Datos Reales)] -> PEPE/USDT SHORT (Conv 97%) | Entrada: 0.00000340 | SL: 0.00000344 | TP: 0.00000331 | Tamaño: $4,032.37 USD (Riesgo controlado: $44.53) | OK riesgo 0.50% (dd 16.2%)
+[2026-11-28 18:31:13] [3. Chimichurri] 🛡️ [RiskManager] PEPE/USDT SHORT bloqueado: poco margen de apalancamiento restante
+[2026-11-28 18:31:13] [4. Francotirador] 🛡️ [RiskManager] PEPE/USDT SHORT bloqueado: poco margen de apalancamiento restante
+[2026-11-28 18:31:15] [5. Berserker] 🛡️ [RiskManager] PEPE/USDT SHORT bloqueado: FRENO EMERGENCIA: drawdown 21.4% desde pico realizado
+[2026-11-28 18:31:16] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,903.66 (4A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,292.33 (2A/28C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,960.68 (1A/38C) | 7. Escape: $11,479.61 (1A/44C)
