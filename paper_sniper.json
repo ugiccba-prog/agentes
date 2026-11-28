@@ -1,9 +1,9 @@
 {
   "initial_balance_usd": 10000.0,
-  "cash_balance_usd": 10215.27,
-  "equity_usd": 10289.61,
-  "realized_pnl_usd": 215.27,
-  "unrealized_pnl_usd": 74.34,
+  "cash_balance_usd": 10316.92,
+  "equity_usd": 10284.54,
+  "realized_pnl_usd": 316.92,
+  "unrealized_pnl_usd": -32.38,
   "peak_equity_usd": 11002.12,
   "realized_peak_equity_usd": 11002.12,
   "day_start_equity_usd": 10150.8,
@@ -12,10 +12,10 @@
   "realized_max_drawdown_pct": 7.151803470603846,
   "dd_halt_until_utc": "",
   "dd_recovery_mode": false,
-  "total_trades": 27,
-  "winning_trades": 14,
+  "total_trades": 28,
+  "winning_trades": 15,
   "losing_trades": 13,
-  "last_updated": "2026-11-28 14:34:56 UTC",
+  "last_updated": "2026-11-28 14:38:02 UTC",
   "open_positions": [
     {
       "id": "ORD-321556",
@@ -34,25 +34,6 @@
       "unrealized_pnl_usd": -32.38,
       "unrealized_pnl_pct": -0.04,
       "reason": "Chimichurri Alpha SHORT (ADX=26.9, Vol=1.00x, RSI=34.6, Ruptura Donchian)",
-      "broker_mode": "Paper Trading En Vivo (Datos Reales)"
-    },
-    {
-      "id": "ORD-656812",
-      "symbol": "BTC/USDT",
-      "market": "CRYPTO",
-      "strategy": "chimichurri_alpha",
-      "side": "SHORT",
-      "entry_time": "2026-11-27 20:00:56 UTC",
-      "entry_price": 59868.43,
-      "current_price": 59300.06,
-      "size": 0.20976,
-      "notional_usd": 12557.81,
-      "stop_loss": 59313.0377711917,
-      "take_profit": 58729.7603401926,
-      "initial_risk_dist": 478.5415755182,
-      "unrealized_pnl_usd": 106.72,
-      "unrealized_pnl_pct": 0.85,
-      "reason": "Chimichurri Alpha SHORT (ADX=34.9, Vol=0.39x, RSI=41.5, Pullback Tendencia)",
       "broker_mode": "Paper Trading En Vivo (Datos Reales)"
     }
   ],
@@ -542,6 +523,24 @@
       "broker_mode": "Paper Trading En Vivo (Datos Reales)",
       "risk_usd": 98.0,
       "r_multiple": -1.246
+    },
+    {
+      "id": "ORD-656812",
+      "symbol": "BTC/USDT",
+      "market": "CRYPTO",
+      "strategy": "chimichurri_alpha",
+      "side": "SHORT",
+      "entry_time": "2026-11-27 20:00:56 UTC",
+      "exit_time": "2026-11-28 14:37:00 UTC",
+      "entry_price": 59868.43,
+      "exit_price": 59324.25,
+      "size": 0.20976,
+      "pnl_usd": 101.65,
+      "pnl_pct": 0.81,
+      "exit_reason": "Stop Loss / Trailing Stop Ejecutado",
+      "broker_mode": "Paper Trading En Vivo (Datos Reales)",
+      "risk_usd": 100.38,
+      "r_multiple": 1.013
     }
   ],
   "excluded_trades": []
