@@ -1,5 +1,7 @@
 # Contexto Automático del Proyecto para Antigravity (`agentes`)
 
+> ⛔ **AGENTE DETENIDO DEFINITIVAMENTE (2026-11-28).** El dueño pidió que no opere más. El workflow `Agente Trading 24/7 en la Nube` quedó deshabilitado. **No prender el supervisor, el panel ni reactivar el workflow** salvo que el dueño lo pida de nuevo de forma explícita, sabiendo que estaba detenido.
+
 Cuando el usuario abra este proyecto en otra PC (por ejemplo, **la PC del club**) y pida prender o poner a funcionar el agente:
 
 1. **Qué es este repositorio:**

@@ -1,4 +1,8 @@
-# 🦈 Agente de Trading Cuantitativo Multi-Mercado — 7 Opciones en Vivo 24/7
+# 🦈 Agente de Trading Cuantitativo Multi-Mercado — 7 Opciones (DETENIDO)
+
+> ⛔ **AGENTE DETENIDO DEFINITIVAMENTE el 2026-11-28 18:40 UTC por decisión del dueño.** No opera más.  
+> Resultado final de la prueba de 7 días (21/11 → 28/11): las 7 carteras suman **$69,038** sobre $70,000 iniciales (**−$962, −1,4%**); 274 operaciones, **−13,9R neto** (+26,8R bruto, −40,7R en comisiones). Ninguna opción mostró una ventaja estadísticamente distinta de cero.  
+> Las posiciones que quedaron abiertas están congeladas al último precio. Lo de abajo es la última foto, ya no se actualiza.
 
 > 📱 **LINK PÚBLICO PARA EL CELULAR (Funciona con tu PC apagada):**  
 > 👉 **https://ugiccba-prog.github.io/agentes/**  
