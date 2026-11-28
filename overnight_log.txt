@@ -10352,3 +10352,10 @@
 [2026-11-28 14:19:48] ✅ FASE WALK-FORWARD COMPLETADA (0 ajustes aplicados).
 [2026-11-28 14:26:11] [2. Híbrido ADX] ✅ CERRADA DOGE/USDT (SHORT) a 0.05666 | PnL: $+0.46 USD (Stop Loss / Trailing Stop Ejecutado)
 [2026-11-28 14:26:12] [7. Escape] ✅ CERRADA DOGE/USDT (SHORT) a 0.05666 | PnL: $+92.26 USD (Stop Loss / Trailing Stop Ejecutado)
+[2026-11-28 14:30:20] ☁️ [GITHUB CLOUD] Cierre de vela #65 (7 Opciones) de la sesión #40...
+[2026-11-28 14:30:24]    SUI/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 14:30:27]    AVAX/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 14:30:27]    GBP/JPY | Esperando señal de bollinger_reversion
+[2026-11-28 14:30:27]    GBP/USD | Esperando señal de chimichurri_alpha
+[2026-11-28 14:30:27] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
+[2026-11-28 14:30:46] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,932.66 (2A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,289.06 (2A/27C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,940.39 (0A/38C) | 7. Escape: $11,479.61 (1A/44C)
