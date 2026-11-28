@@ -10467,3 +10467,14 @@
 [2026-11-28 16:45:35]    GBP/USD | Esperando señal de chimichurri_alpha
 [2026-11-28 16:45:35] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
 [2026-11-28 16:45:52] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,925.11 (3A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,284.54 (1A/28C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,940.39 (0A/38C) | 7. Escape: $11,479.61 (1A/44C)
+[2026-11-28 17:00:27] ☁️ [GITHUB CLOUD] Cierre de vela #206 (7 Opciones) de la sesión #40...
+[2026-11-28 17:00:30]    SUI/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 17:00:33]    AVAX/USDT | Esperando señal de chimichurri_alpha
+[2026-11-28 17:00:34]    GBP/JPY | Esperando señal de bollinger_reversion
+[2026-11-28 17:00:34]    GBP/USD | Esperando señal de chimichurri_alpha
+[2026-11-28 17:00:34] 💓 Cierre de Vela | Equity: $9,352.71 USD (Efectivo: $9,392.20 | Flotante: $-39.49 | Peak: $10,892.88) | Abiertas: 1 | Cerradas: 34
+[2026-11-28 17:00:37] [2. Híbrido ADX] 🛡️ [RiskManager] BTC/USDT LONG bloqueado: ya hay posición abierta en este símbolo
+[2026-11-28 17:00:51] [3. Chimichurri] 🛡️ [RiskManager] BTC/USDT LONG bloqueado: poco margen de apalancamiento restante
+[2026-11-28 17:00:51] [4. Francotirador] 🎯 [Francotirador] BTC/USDT LONG descartado: sin alineación Macro 1H (0)
+[2026-11-28 17:00:51] [5. Berserker] 🛡️ [RiskManager] BTC/USDT LONG bloqueado: FRENO EMERGENCIA: drawdown 21.4% desde pico realizado
+[2026-11-28 17:00:51] 📊 Marcador 7 Opciones | 1. WF Base: $9,352.71 (1A/34C) | 2. Híbrido ADX: $8,945.09 (3A/42C) | 3. Chimichurri: $11,394.42 (2A/48C) | 4. Francotirador: $10,284.54 (1A/28C) | 5. Berserker: $8,680.36 (0A/40C) | 6. Resorte: $8,940.39 (0A/38C) | 7. Escape: $11,479.61 (1A/44C)
