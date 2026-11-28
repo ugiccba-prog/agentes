@@ -1,9 +1,9 @@
 {
   "initial_balance_usd": 10000.0,
   "cash_balance_usd": 10316.92,
-  "equity_usd": 10270.65,
+  "equity_usd": 10268.68,
   "realized_pnl_usd": 316.92,
-  "unrealized_pnl_usd": -46.27,
+  "unrealized_pnl_usd": -48.24,
   "peak_equity_usd": 11002.12,
   "realized_peak_equity_usd": 11002.12,
   "day_start_equity_usd": 10150.8,
@@ -15,7 +15,7 @@
   "total_trades": 28,
   "winning_trades": 15,
   "losing_trades": 13,
-  "last_updated": "2026-11-28 17:31:12 UTC",
+  "last_updated": "2026-11-28 17:34:30 UTC",
   "open_positions": [
     {
       "id": "ORD-321556",
@@ -44,14 +44,14 @@
       "side": "SHORT",
       "entry_time": "2026-11-28 17:31:12 UTC",
       "entry_price": 70.5,
-      "current_price": 70.5,
+      "current_price": 70.51,
       "size": 196.938,
       "notional_usd": 13884.13,
       "stop_loss": 70.8832963034,
       "take_profit": 69.4636626198,
       "initial_risk_dist": 0.3832963034,
-      "unrealized_pnl_usd": -13.88,
-      "unrealized_pnl_pct": -0.1,
+      "unrealized_pnl_usd": -15.85,
+      "unrealized_pnl_pct": -0.11,
       "reason": "Chimichurri Alpha SHORT (ADX=25.5, Vol=0.72x, RSI=43.1, Pullback Tendencia)",
       "broker_mode": "Paper Trading En Vivo (Datos Reales)"
     }
